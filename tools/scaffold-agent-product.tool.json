@@ -1,0 +1,16 @@
+{
+  "name": "scaffold_agent_product",
+  "description": "Select an Agent framework and write a new runnable project skeleton inside the current workspace.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "requirement": { "type": "string", "minLength": 10 },
+      "output": { "type": "string", "minLength": 1 },
+      "framework": { "type": "string" }
+    },
+    "required": ["requirement", "output"],
+    "additionalProperties": false
+  },
+  "sideEffects": "workspace-write",
+  "implementation": "npm run agent-kit -- create <requirement> --out <output>"
+}

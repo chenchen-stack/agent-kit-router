@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ñ¡Ôñ Agent ¼Ü¹¹"
+  short_description: "Choose a safe and suitable Agent architecture"
+  default_prompt: "Use $select-agent-architecture to recommend an Agent architecture for this product."

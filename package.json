@@ -1,0 +1,39 @@
+{
+  "name": "agent-kit-router",
+  "version": "0.1.0",
+  "description": "Discover, evaluate, select and scaffold modern AI Agent frameworks from one safe CLI.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "chenchen-stack",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chenchen-stack/agent-kit-router.git"
+  },
+  "homepage": "https://github.com/chenchen-stack/agent-kit-router#readme",
+  "bugs": {
+    "url": "https://github.com/chenchen-stack/agent-kit-router/issues"
+  },
+  "keywords": [
+    "agent",
+    "agent-framework",
+    "mcp",
+    "a2a",
+    "codex",
+    "claude-code",
+    "langgraph",
+    "crewai",
+    "hermes-agent"
+  ],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "bin": {
+    "agent-kit": "./bin/agent-kit.mjs"
+  },
+  "scripts": {
+    "agent-kit": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "doctor": "node --experimental-strip-types src/cli.ts doctor"
+  }
+}

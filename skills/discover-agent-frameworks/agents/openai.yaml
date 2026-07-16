@@ -1,0 +1,4 @@
+interface:
+  display_name: "·¢ÏÖ Agent ¿ò¼Ü"
+  short_description: "Find and assess current Agent frameworks"
+  default_prompt: "Use $discover-agent-frameworks to find and assess current Agent frameworks for my requirement."

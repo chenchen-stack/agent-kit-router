@@ -1,0 +1,4 @@
+interface:
+  display_name: "生成 Agent 产品"
+  short_description: "Generate a runnable Agent product skeleton"
+  default_prompt: "Use $scaffold-agent-product to generate a runnable Agent project from this requirement."

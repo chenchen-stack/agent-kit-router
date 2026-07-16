@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "github": {
+    "maxResults": 30,
+    "requireLicenseForProduction": true,
+    "rejectArchived": true,
+    "inactiveDaysWarning": 365
+  },
+  "execution": {
+    "autoClone": false,
+    "autoInstall": false,
+    "requireExplicitYesForInstall": true
+  },
+  "protocols": {
+    "tools": "MCP",
+    "agentInteroperability": "A2A",
+    "codingInstructions": "AGENTS.md",
+    "skills": "SKILL.md"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "github_framework_search",
+  "description": "Search GitHub metadata for current Agent frameworks without cloning or executing code.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "query": { "type": "string", "minLength": 2 },
+      "limit": { "type": "integer", "minimum": 1, "maximum": 30, "default": 10 }
+    },
+    "required": ["query"],
+    "additionalProperties": false
+  },
+  "sideEffects": "read-only-network",
+  "implementation": "npm run agent-kit -- search <query> --json"
+}
